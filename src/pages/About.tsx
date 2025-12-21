@@ -33,7 +33,7 @@ const About = () => {
               {
                 img: "/lovable-uploads/08bea42d-b5a9-47e8-ab21-3405dfeb0bcd.png",
                 name: "Dhanush DB",
-                title: "Mukhya Nirvaahak, COO",
+                title: "Mukhya Nirvaahak, Business Strategy & Growth Advisor",
                 desc: "With 4 years of developmental experience of working and developing space technologies as well, Oversees operations with precision, ensuring seamless execution from research to product delivery. Drives organizational efficiency, uniting ancient principles with modern semiconductor innovation."
               },
               {
